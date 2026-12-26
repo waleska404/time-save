@@ -4,6 +4,14 @@ import Foundation
 
 enum CategoryKind: String, Codable, CaseIterable, Sendable {
     case distracting, productive, neutral
+
+    var name: String {
+        switch self {
+        case .distracting: String(localized: "Distraction")
+        case .productive: String(localized: "Productive")
+        case .neutral: String(localized: "Neutral")
+        }
+    }
 }
 
 /// Built-in categories keep a stable identity so their names follow the device language.

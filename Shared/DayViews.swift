@@ -6,6 +6,7 @@ extension DeviceActivityReport.Context {
     static let day = Self("day")
     static let goal = Self("goal")
     static let topApps = Self("topApps")
+    static let remaining = Self("remaining")
 }
 
 /// The day as a 24-hour clock: one bar per hour, longer the more the phone was used.
@@ -102,6 +103,12 @@ struct CategoryBreakdown: View {
 
     private var visible: [DayUsage.CategoryTotal] { totals.filter { $0.duration >= 60 } }
 
+    /// There is room for six: the most used ones, in their usual order.
+    private var listed: [DayUsage.CategoryTotal] {
+        let top = Set(totals.sorted { $0.duration > $1.duration }.prefix(6).map(\.id))
+        return totals.filter { top.contains($0.id) }
+    }
+
     var body: some View {
         VStack(spacing: 12) {
             GeometryReader { proxy in
@@ -120,7 +127,7 @@ struct CategoryBreakdown: View {
             .accessibilityHidden(true)
 
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 16), GridItem(.flexible())], spacing: 6) {
-                ForEach(totals.prefix(6)) { item in
+                ForEach(listed) { item in
                     HStack(spacing: 6) {
                         Circle().fill(Theme.category(item.category.colorIndex)).frame(width: 9, height: 9)
                         Text(item.category.name).fontWeight(.semibold)
@@ -159,6 +166,35 @@ struct GoalView: View {
         .fontDesign(.rounded)
         .foregroundStyle(Theme.ink)
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// The goal with the time left, for the Streak screen.
+struct RemainingView: View {
+    static let height: CGFloat = 40
+    var usage: DayUsage
+
+    var body: some View {
+        VStack(spacing: 7) {
+            HStack {
+                Text("Distraction").fontWeight(.semibold)
+                Spacer()
+                Text(detail).foregroundStyle(Theme.secondary)
+            }
+            .font(.subheadline)
+            .lineLimit(1)
+            ProgressLine(fraction: usage.goal > 0 ? usage.distracting / usage.goal : 0)
+        }
+        .frame(maxHeight: .infinity)
+        .background(Theme.card)
+        .fontDesign(.rounded)
+        .foregroundStyle(Theme.ink)
+        .accessibilityElement(children: .combine)
+    }
+
+    private var detail: LocalizedStringKey {
+        let left = usage.goal - usage.distracting
+        return left > 0 ? "\(left.longDuration) left" : "\((-left).longDuration) over"
     }
 }
 

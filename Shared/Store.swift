@@ -7,8 +7,9 @@ struct Store: @unchecked Sendable {
 
     private let defaults = UserDefaults(suiteName: appGroup) ?? .standard
 
-    enum Key: String {
+    enum Key: String, CaseIterable {
         case hasOnboarded, goalMinutes, categories, streak, timer
+        case appearance, warnsNearLimit, sendsDailySummary, lastWarningDay
     }
 
     var hasOnboarded: Bool {
@@ -30,6 +31,30 @@ struct Store: @unchecked Sendable {
         get { read(.streak) ?? StreakLog() }
         nonmutating set { write(newValue, .streak) }
     }
+
+    var warnsNearLimit: Bool {
+        get { defaults.bool(forKey: Key.warnsNearLimit.rawValue) }
+        nonmutating set { defaults.set(newValue, forKey: Key.warnsNearLimit.rawValue) }
+    }
+
+    var sendsDailySummary: Bool {
+        get { defaults.bool(forKey: Key.sendsDailySummary.rawValue) }
+        nonmutating set { defaults.set(newValue, forKey: Key.sendsDailySummary.rawValue) }
+    }
+
+    /// The last day the person was warned, so changing the goal never repeats the warning.
+    var lastWarningDay: String? {
+        get { string(.lastWarningDay) }
+        nonmutating set { set(newValue, .lastWarningDay) }
+    }
+
+    func eraseAll() {
+        Key.allCases.forEach { defaults.removeObject(forKey: $0.rawValue) }
+    }
+
+    func string(_ key: Key) -> String? { defaults.string(forKey: key.rawValue) }
+
+    func set(_ value: String?, _ key: Key) { defaults.set(value, forKey: key.rawValue) }
 
     func read<Value: Decodable>(_ key: Key) -> Value? {
         defaults.data(forKey: key.rawValue).flatMap { try? JSONDecoder().decode(Value.self, from: $0) }

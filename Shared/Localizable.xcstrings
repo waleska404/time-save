@@ -11,6 +11,16 @@
         }
       }
     },
+    "%@ left": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te quedan %@"
+          }
+        }
+      }
+    },
     "%@ less than your average": {
       "localizations": {
         "es": {
@@ -27,6 +37,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ más que tu media"
+          }
+        }
+      }
+    },
+    "%@ over": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te has pasado %@"
           }
         }
       }
@@ -103,6 +123,36 @@
         }
       }
     },
+    "%lld of %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld de %2$lld"
+          }
+        }
+      }
+    },
+    "10 minutes left": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te quedan 10 minutos"
+          }
+        }
+      }
+    },
+    "A day counts if you stay within your goal and every daily limit. If you go over, the streak goes back to zero, but your best one stays.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un día cuenta si no pasas tu objetivo ni ningún límite diario. Si te pasas, la racha vuelve a cero, pero tu mejor marca se queda."
+          }
+        }
+      }
+    },
     "A session cannot end in the future.": {
       "localizations": {
         "es": {
@@ -123,12 +173,62 @@
         }
       }
     },
+    "Allow TimeSave notifications in your iPhone's Settings.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite los avisos de TimeSave en los Ajustes del iPhone."
+          }
+        }
+      }
+    },
     "Allow access": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Dar permiso"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apariencia"
+          }
+        }
+      }
+    },
+    "Apps": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automática"
+          }
+        }
+      }
+    },
+    "Best streak": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejor racha"
           }
         }
       }
@@ -153,6 +253,16 @@
         }
       }
     },
+    "Blue": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul"
+          }
+        }
+      }
+    },
     "By project": {
       "localizations": {
         "es": {
@@ -173,6 +283,16 @@
         }
       }
     },
+    "Categories": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Categorías"
+          }
+        }
+      }
+    },
     "Choose": {
       "localizations": {
         "es": {
@@ -183,12 +303,42 @@
         }
       }
     },
+    "Choose your distracting apps in Settings to start your streak": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige tus apps de distracción en Ajustes para empezar tu racha"
+          }
+        }
+      }
+    },
     "Close": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Cerrar"
+          }
+        }
+      }
+    },
+    "Close to the limit": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca del límite"
+          }
+        }
+      }
+    },
+    "Color": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
           }
         }
       }
@@ -213,6 +363,46 @@
         }
       }
     },
+    "Count in the total": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contar en el total"
+          }
+        }
+      }
+    },
+    "Daily goal": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetivo diario"
+          }
+        }
+      }
+    },
+    "Daily summary": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resumen del día"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oscura"
+          }
+        }
+      }
+    },
     "Day": {
       "localizations": {
         "es": {
@@ -233,6 +423,46 @@
         }
       }
     },
+    "Delete all data": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar todos los datos"
+          }
+        }
+      }
+    },
+    "Delete all data?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar todos los datos?"
+          }
+        }
+      }
+    },
+    "Delete category": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar categoría"
+          }
+        }
+      }
+    },
+    "Delete everything": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar todo"
+          }
+        }
+      }
+    },
     "Delete project": {
       "localizations": {
         "es": {
@@ -249,6 +479,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eliminar sesión"
+          }
+        }
+      }
+    },
+    "Delete this category?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar esta categoría?"
           }
         }
       }
@@ -319,6 +559,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Duración"
+          }
+        }
+      }
+    },
+    "Each app is in just one category, so no minute counts twice.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada app está en una sola categoría, así ningún minuto cuenta dos veces."
+          }
+        }
+      }
+    },
+    "Edit category": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar categoría"
           }
         }
       }
@@ -403,6 +663,26 @@
         }
       }
     },
+    "Gray": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gris"
+          }
+        }
+      }
+    },
+    "Green": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde"
+          }
+        }
+      }
+    },
     "History": {
       "localizations": {
         "es": {
@@ -463,6 +743,16 @@
         }
       }
     },
+    "Its apps will go to Other.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sus apps pasarán a Otros."
+          }
+        }
+      }
+    },
     "Its sessions are kept without a project.": {
       "localizations": {
         "es": {
@@ -499,6 +789,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menos"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clara"
           }
         }
       }
@@ -543,6 +843,26 @@
         }
       }
     },
+    "Neutral": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neutral"
+          }
+        }
+      }
+    },
+    "New category": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva categoría"
+          }
+        }
+      }
+    },
     "New project": {
       "localizations": {
         "es": {
@@ -583,6 +903,16 @@
         }
       }
     },
+    "Not measured": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin medir"
+          }
+        }
+      }
+    },
     "Not now": {
       "localizations": {
         "es": {
@@ -603,12 +933,52 @@
         }
       }
     },
+    "Notifications": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos"
+          }
+        }
+      }
+    },
+    "Notifications are off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los avisos están desactivados"
+          }
+        }
+      }
+    },
     "OK": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Vale"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivado"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado"
           }
         }
       }
@@ -623,12 +993,52 @@
         }
       }
     },
+    "Open Settings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        }
+      }
+    },
+    "Open TimeSave to see today's screen time.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre TimeSave para ver tu tiempo de pantalla de hoy."
+          }
+        }
+      }
+    },
+    "Orange": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naranja"
+          }
+        }
+      }
+    },
     "Other": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Otros"
+          }
+        }
+      }
+    },
+    "Over your limits": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No cumplido"
           }
         }
       }
@@ -659,6 +1069,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Semana anterior"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidad"
+          }
+        }
+      }
+    },
+    "Productive": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Productiva"
           }
         }
       }
@@ -733,6 +1163,16 @@
         }
       }
     },
+    "Screen Time access": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acceso a Tiempo de uso"
+          }
+        }
+      }
+    },
     "Screen Time access is needed to measure your day. You can allow it and try again.": {
       "localizations": {
         "es": {
@@ -753,6 +1193,16 @@
         }
       }
     },
+    "See how your day went": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira cómo ha ido tu día"
+          }
+        }
+      }
+    },
     "See where your day goes": {
       "localizations": {
         "es": {
@@ -769,6 +1219,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ver tu uso"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
           }
         }
       }
@@ -853,6 +1313,16 @@
         }
       }
     },
+    "Streak": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Racha"
+          }
+        }
+      }
+    },
     "Streak: %lld days": {
       "localizations": {
         "en": {
@@ -913,6 +1383,26 @@
         }
       }
     },
+    "The most you want to spend in your distracting categories. Productive time does not count.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es el máximo que quieres pasar en tus categorías de distracción. El tiempo productivo no cuenta."
+          }
+        }
+      }
+    },
+    "The rest": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El resto"
+          }
+        }
+      }
+    },
     "The session is shorter than its pauses.": {
       "localizations": {
         "es": {
@@ -939,6 +1429,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esta app está bloqueada"
+          }
+        }
+      }
+    },
+    "This month": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este mes"
           }
         }
       }
@@ -1003,6 +1503,46 @@
         }
       }
     },
+    "Today can be day %lld": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoy puede ser el día %lld"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        }
+      }
+    },
+    "Upcoming": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendiente"
+          }
+        }
+      }
+    },
+    "Violet": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violeta"
+          }
+        }
+      }
+    },
     "We need your permission": {
       "localizations": {
         "es": {
@@ -1013,12 +1553,32 @@
         }
       }
     },
+    "We warn you when you have 10 minutes left. The summary arrives at %@.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te avisamos cuando te queden 10 minutos. El resumen llega a las %@."
+          }
+        }
+      }
+    },
     "What did you work on?": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "¿En qué has trabajado?"
+          }
+        }
+      }
+    },
+    "Within your limits": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cumplido"
           }
         }
       }
@@ -1043,12 +1603,82 @@
         }
       }
     },
+    "Yellow": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amarillo"
+          }
+        }
+      }
+    },
+    "You are close to your daily goal.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estás cerca de tu objetivo diario."
+          }
+        }
+      }
+    },
+    "You went over today. You can start again tomorrow.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoy te has pasado. Mañana puedes empezar de nuevo."
+          }
+        }
+      }
+    },
+    "Your categories, streak, projects and sessions will be deleted. This cannot be undone.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrarán tus categorías, tu racha, tus proyectos y tus sesiones. No se puede deshacer."
+          }
+        }
+      }
+    },
+    "Your data could not be deleted. Try again.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se han podido borrar tus datos. Inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "Your data is stored only on this iPhone.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tus datos se guardan solo en este iPhone."
+          }
+        }
+      }
+    },
     "Your data never leaves your iPhone.": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Tus datos no salen del iPhone."
+          }
+        }
+      }
+    },
+    "Your first day starts tomorrow": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu primer día empieza mañana"
           }
         }
       }
@@ -1073,12 +1703,32 @@
         }
       }
     },
+    "days within your limits": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "días cumplidos"
+          }
+        }
+      }
+    },
     "of %@": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "de %@"
+          }
+        }
+      }
+    },
+    "within your limits": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cumpliendo tus límites"
           }
         }
       }

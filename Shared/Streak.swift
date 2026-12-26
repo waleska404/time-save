@@ -9,7 +9,32 @@ struct StreakLog: Codable, Equatable, Sendable {
     struct Summary: Equatable, Sendable {
         var current = 0
         var best = 0
+        /// The last day of the best streak.
+        var bestEnd: Date?
         var isTodayExceeded = false
+    }
+
+    enum DayState: Sendable {
+        case met, missed, inPlay, upcoming, untracked
+    }
+
+    func state(of date: Date, today: Date, calendar: Calendar = .current) -> DayState {
+        let key = Self.key(for: date, calendar: calendar)
+        let todayKey = Self.key(for: today, calendar: calendar)
+        if key > todayKey { return .upcoming }
+        if exceededDays.contains(key) { return .missed }
+        guard let firstDay, key >= firstDay else { return .untracked }
+        return key == todayKey ? .inPlay : .met
+    }
+
+    /// Finished days of the month that were measured, and how many stayed within the limits.
+    func month(containing today: Date, calendar: Calendar = .current) -> (met: Int, finished: Int) {
+        guard let start = calendar.dateInterval(of: .month, for: today)?.start else { return (0, 0) }
+        let states = (0..<(calendar.component(.day, from: today) - 1))
+            .compactMap { calendar.date(byAdding: .day, value: $0, to: start) }
+            .map { state(of: $0, today: today, calendar: calendar) }
+        let met = states.count { $0 == .met }
+        return (met, met + states.count { $0 == .missed })
     }
 
     static func key(for date: Date, calendar: Calendar = .current) -> String {
@@ -33,6 +58,7 @@ struct StreakLog: Codable, Equatable, Sendable {
         guard let firstDay else { return result }
 
         var run = 0
+        var runEnd: Date?
         var isCurrentRun = true
         var day = today
         while let previous = calendar.date(byAdding: .day, value: -1, to: day) {
@@ -43,9 +69,14 @@ struct StreakLog: Codable, Equatable, Sendable {
                 if isCurrentRun { result.current = run }
                 isCurrentRun = false
                 run = 0
+                runEnd = nil
             } else {
                 run += 1
-                result.best = max(result.best, run)
+                if runEnd == nil { runEnd = day }
+                if run > result.best {
+                    result.best = run
+                    result.bestEnd = runEnd
+                }
             }
         }
         if isCurrentRun { result.current = run }

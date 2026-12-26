@@ -8,7 +8,6 @@ struct OnboardingFlow: View {
     @State private var path: [Step] = []
 
     var body: some View {
-        @Bindable var model = model
         NavigationStack(path: $path) {
             WelcomeStep { path.append(.access) }
                 .navigationDestination(for: Step.self) { step in
@@ -18,11 +17,6 @@ struct OnboardingFlow: View {
                     case .goal: GoalStep { model.finishOnboarding() }
                     }
                 }
-        }
-        .alert("Something is missing", isPresented: Binding(get: { model.setupError != nil }, set: { if !$0 { model.setupError = nil } })) {
-            Button("OK") {}
-        } message: {
-            Text(model.setupError ?? "")
         }
     }
 }
@@ -196,31 +190,10 @@ private struct GoalStep: View {
         @Bindable var model = model
         StepLayout(number: 3) {
             StepTitle(title: "How much distraction a day?", message: "The most you want to spend in Social and Entertainment. Productive time does not count.")
-            HStack {
-                step("minus", label: "Less", by: -15)
-                Text((Double(model.goalMinutes) * 60).shortDuration)
-                    .font(.system(size: 44, weight: .heavy, design: .rounded))
-                    .contentTransition(.numericText())
-                    .frame(maxWidth: .infinity)
-                step("plus", label: "More", by: 15)
-            }
-            .padding(.vertical, 18)
-            .card()
-            .padding(.top, 14)
+            GoalStepper(minutes: $model.goalMinutes).padding(.top, 14)
             Text("Every day within your limits adds to your streak.").font(.subheadline).foregroundStyle(Theme.secondary)
         } actions: {
             Button("Done", action: finish).buttonStyle(PrimaryButtonStyle())
         }
-    }
-
-    private func step(_ icon: String, label: LocalizedStringKey, by amount: Int) -> some View {
-        Button {
-            withAnimation(.snappy) { model.goalMinutes = min(max(model.goalMinutes + amount, 15), 480) }
-        } label: {
-            Image(systemName: icon).font(.title3.weight(.semibold)).foregroundStyle(Theme.ink)
-                .frame(width: 52, height: 52)
-                .background(Theme.track, in: .circle)
-        }
-        .accessibilityLabel(label)
     }
 }

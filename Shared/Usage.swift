@@ -51,7 +51,7 @@ extension TimeInterval {
 #if targetEnvironment(simulator)
 extension DayUsage {
     /// The simulator has no Screen Time data, so the app draws this sample there.
-    static let sample: DayUsage = {
+    static var sample: DayUsage {
         let minutes: [Double] = [0, 0, 0, 0, 0, 0, 0, 6, 14, 8, 5, 9, 12, 18, 16, 7, 6, 13, 17, 12, 15, 20, 14, 0]
         return DayUsage(
             hours: minutes.map { $0 * 60 },
@@ -60,6 +60,6 @@ extension DayUsage {
             previousAverage: 220 * 60,
             goal: TimeInterval(Store.shared.goalMinutes * 60)
         )
-    }()
+    }
 }
 #endif

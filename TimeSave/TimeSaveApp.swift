@@ -13,6 +13,12 @@ struct TimeSaveApp: App {
             .environment(model)
             .fontDesign(.rounded)
             .tint(Theme.accentText)
+            .preferredColorScheme(model.appearance.colorScheme)
+            .alert("Something is missing", isPresented: Binding(get: { model.setupError != nil }, set: { if !$0 { model.setupError = nil } })) {
+                Button("OK") {}
+            } message: {
+                Text(model.setupError ?? "")
+            }
         }
         .modelContainer(for: [Project.self, WorkSession.self])
     }

@@ -8,6 +8,7 @@ struct UsageReportExtension: DeviceActivityReportExtension {
     var body: some DeviceActivityReportScene {
         DayReport { DayView(usage: $0) }
         GoalReport { GoalView(usage: $0) }
+        RemainingReport { RemainingView(usage: $0) }
         TopAppsReport { TopAppsView(apps: $0.apps) }
     }
 }
@@ -24,6 +25,15 @@ struct DayReport: DeviceActivityReportScene {
 struct GoalReport: DeviceActivityReportScene {
     let context: DeviceActivityReport.Context = .goal
     let content: (DayUsage) -> GoalView
+
+    func makeConfiguration(representing data: DeviceActivityResults<DeviceActivityData>) async -> DayUsage {
+        await UsageReader.today(from: data)
+    }
+}
+
+struct RemainingReport: DeviceActivityReportScene {
+    let context: DeviceActivityReport.Context = .remaining
+    let content: (DayUsage) -> RemainingView
 
     func makeConfiguration(representing data: DeviceActivityResults<DeviceActivityData>) async -> DayUsage {
         await UsageReader.today(from: data)
