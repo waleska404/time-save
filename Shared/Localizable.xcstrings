@@ -31,6 +31,16 @@
         }
       }
     },
+    "%@ to %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ a %2$@"
+          }
+        }
+      }
+    },
     "%lld chosen": {
       "localizations": {
         "es": {
@@ -93,6 +103,26 @@
         }
       }
     },
+    "A session cannot end in the future.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una sesión no puede terminar en el futuro."
+          }
+        }
+      }
+    },
+    "Add session": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir sesión"
+          }
+        }
+      }
+    },
     "Allow access": {
       "localizations": {
         "es": {
@@ -119,6 +149,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bloquear ahora"
+          }
+        }
+      }
+    },
+    "By project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por proyecto"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
           }
         }
       }
@@ -163,6 +213,86 @@
         }
       }
     },
+    "Day": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        }
+      }
+    },
+    "Delete project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar proyecto"
+          }
+        }
+      }
+    },
+    "Delete session": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar sesión"
+          }
+        }
+      }
+    },
+    "Delete this project?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar este proyecto?"
+          }
+        }
+      }
+    },
+    "Delete this session?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar esta sesión?"
+          }
+        }
+      }
+    },
+    "Discard session": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descartar sesión"
+          }
+        }
+      }
+    },
+    "Discard this session?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Descartar esta sesión?"
+          }
+        }
+      }
+    },
     "Distraction": {
       "localizations": {
         "es": {
@@ -179,6 +309,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Listo"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración"
+          }
+        }
+      }
+    },
+    "Edit session": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar sesión"
+          }
+        }
+      }
+    },
+    "Ends the next day": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termina al día siguiente"
           }
         }
       }
@@ -213,6 +373,26 @@
         }
       }
     },
+    "Finish and save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminar y guardar"
+          }
+        }
+      }
+    },
+    "From": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde"
+          }
+        }
+      }
+    },
     "Get started": {
       "localizations": {
         "es": {
@@ -223,12 +403,32 @@
         }
       }
     },
+    "History": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial"
+          }
+        }
+      }
+    },
     "Home": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Inicio"
+          }
+        }
+      }
+    },
+    "Hours": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horas"
           }
         }
       }
@@ -249,6 +449,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "¿Cuánta distracción al día?"
+          }
+        }
+      }
+    },
+    "In progress": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En marcha"
+          }
+        }
+      }
+    },
+    "Its sessions are kept without a project.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sus sesiones se conservan sin proyecto."
+          }
+        }
+      }
+    },
+    "Latest sessions": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Últimas sesiones"
           }
         }
       }
@@ -283,6 +513,16 @@
         }
       }
     },
+    "Minimize": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimizar"
+          }
+        }
+      }
+    },
     "More": {
       "localizations": {
         "es": {
@@ -293,12 +533,72 @@
         }
       }
     },
+    "Name": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
+          }
+        }
+      }
+    },
+    "New project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo proyecto"
+          }
+        }
+      }
+    },
+    "Next week": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semana siguiente"
+          }
+        }
+      }
+    },
+    "No project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin proyecto"
+          }
+        }
+      }
+    },
+    "No sessions this week": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay sesiones esta semana"
+          }
+        }
+      }
+    },
     "Not now": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Ahora no"
+          }
+        }
+      }
+    },
+    "Note (optional)": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nota (opcional)"
           }
         }
       }
@@ -333,12 +633,82 @@
         }
       }
     },
+    "Pause": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausar"
+          }
+        }
+      }
+    },
+    "Paused": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pausa"
+          }
+        }
+      }
+    },
+    "Previous week": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semana anterior"
+          }
+        }
+      }
+    },
     "Productivity": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Productividad"
+          }
+        }
+      }
+    },
+    "Project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proyecto"
+          }
+        }
+      }
+    },
+    "Rename": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar nombre"
+          }
+        }
+      }
+    },
+    "Rename project": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambiar nombre del proyecto"
+          }
+        }
+      }
+    },
+    "Resume": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reanudar"
           }
         }
       }
@@ -353,12 +723,32 @@
         }
       }
     },
+    "Save": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
     "Screen Time access is needed to measure your day. You can allow it and try again.": {
       "localizations": {
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Hace falta el acceso a Tiempo de uso para medir tu día. Puedes permitirlo e intentarlo de nuevo."
+          }
+        }
+      }
+    },
+    "See all": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver todas"
           }
         }
       }
@@ -379,6 +769,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ver tu uso"
+          }
+        }
+      }
+    },
+    "Since %@": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde las %@"
           }
         }
       }
@@ -409,6 +809,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reparte tus apps"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezar"
           }
         }
       }
@@ -503,6 +913,26 @@
         }
       }
     },
+    "The session is shorter than its pauses.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La sesión dura menos que sus pausas."
+          }
+        }
+      }
+    },
+    "The time will not be saved.": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El tiempo no se guardará."
+          }
+        }
+      }
+    },
     "This app is blocked": {
       "localizations": {
         "es": {
@@ -519,6 +949,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esta sección aún no está lista"
+          }
+        }
+      }
+    },
+    "This week": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta semana"
           }
         }
       }
@@ -543,6 +983,16 @@
         }
       }
     },
+    "To": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hasta"
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "es": {
@@ -559,6 +1009,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Necesitamos tu permiso"
+          }
+        }
+      }
+    },
+    "What did you work on?": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿En qué has trabajado?"
+          }
+        }
+      }
+    },
+    "Without %@ of pauses": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contar %@ de pausas"
+          }
+        }
+      }
+    },
+    "Work this week": {
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trabajo de esta semana"
           }
         }
       }

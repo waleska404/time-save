@@ -19,6 +19,8 @@ Built natively with SwiftUI and Apple's Screen Time frameworks. Usage data never
 
 Requires Xcode 27 and iOS 26 or later.
 
+Running on a real iPhone needs a paid Apple Developer Program membership: free personal teams cannot sign the Family Controls capability.
+
 1. Create `Config/Local.xcconfig` with `DEVELOPMENT_TEAM = <your team ID>`.
 2. Open `TimeSave.xcodeproj` and run the `TimeSave` scheme.
 

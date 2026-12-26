@@ -8,6 +8,9 @@ final class AppModel {
 
     private(set) var hasOnboarded: Bool
     private(set) var streak = StreakLog.Summary()
+    private(set) var timer: RunningTimer? {
+        didSet { store.timer = timer }
+    }
     var setupError: String?
 
     var goalMinutes: Int {
@@ -22,6 +25,7 @@ final class AppModel {
         hasOnboarded = store.hasOnboarded
         goalMinutes = store.goalMinutes
         categories = store.categories
+        timer = store.timer
         refresh()
     }
 
@@ -46,6 +50,20 @@ final class AppModel {
 
     func assign(_ selection: FamilyActivitySelection, to category: UsageCategory) {
         categories.assign(selection, to: category.id)
+    }
+
+    func startTimer(projectID: UUID?) {
+        guard timer == nil else { return }
+        timer = RunningTimer(start: .now, projectID: projectID)
+    }
+
+    func togglePause() {
+        if timer?.isPaused == true { timer?.resume(at: .now) } else { timer?.pause(at: .now) }
+    }
+
+    func stopTimer() -> RunningTimer? {
+        defer { timer = nil }
+        return timer
     }
 
     func finishOnboarding() {

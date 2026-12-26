@@ -7,8 +7,8 @@ struct Store: @unchecked Sendable {
 
     private let defaults = UserDefaults(suiteName: appGroup) ?? .standard
 
-    private enum Key: String {
-        case hasOnboarded, goalMinutes, categories, streak
+    enum Key: String {
+        case hasOnboarded, goalMinutes, categories, streak, timer
     }
 
     var hasOnboarded: Bool {
@@ -31,11 +31,11 @@ struct Store: @unchecked Sendable {
         nonmutating set { write(newValue, .streak) }
     }
 
-    private func read<Value: Decodable>(_ key: Key) -> Value? {
+    func read<Value: Decodable>(_ key: Key) -> Value? {
         defaults.data(forKey: key.rawValue).flatMap { try? JSONDecoder().decode(Value.self, from: $0) }
     }
 
-    private func write(_ value: some Encodable, _ key: Key) {
+    func write(_ value: some Encodable, _ key: Key) {
         guard let data = try? JSONEncoder().encode(value) else { return }
         defaults.set(data, forKey: key.rawValue)
     }

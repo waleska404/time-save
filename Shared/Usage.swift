@@ -32,8 +32,9 @@ struct DayUsage: Sendable {
 extension TimeInterval {
     var wholeMinutes: Int { Int(self) / 60 }
 
-    /// "3 h 12 min", "2 h", "47 min".
+    /// "3 h 12 min", "2 h", "47 min", "< 1 min".
     var longDuration: String {
+        if self > 0, wholeMinutes == 0 { return "< 1 min" }
         let (hours, minutes) = wholeMinutes.quotientAndRemainder(dividingBy: 60)
         if hours == 0 { return "\(minutes) min" }
         return minutes == 0 ? "\(hours) h" : "\(hours) h \(minutes) min"

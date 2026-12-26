@@ -1,3 +1,4 @@
+import SwiftData
 import SwiftUI
 
 @main
@@ -13,6 +14,7 @@ struct TimeSaveApp: App {
             .fontDesign(.rounded)
             .tint(Theme.accentText)
         }
+        .modelContainer(for: [Project.self, WorkSession.self])
     }
 }
 
@@ -22,7 +24,7 @@ struct MainTabs: View {
             Tab("Home", systemImage: "house") { HomeView() }
             Tab("Stats", systemImage: "chart.bar") { ComingSoonView(title: "Stats") }
             Tab("Limits", systemImage: "lock") { ComingSoonView(title: "Limits") }
-            Tab("Timer", systemImage: "timer") { ComingSoonView(title: "Timer") }
+            Tab("Timer", systemImage: "timer") { TimerView() }
         }
     }
 }
