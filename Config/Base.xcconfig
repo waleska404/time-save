@@ -1,0 +1,3 @@
+// Create Config/Local.xcconfig (ignored by git) with your own team:
+// DEVELOPMENT_TEAM = XXXXXXXXXX
+#include? "Local.xcconfig"

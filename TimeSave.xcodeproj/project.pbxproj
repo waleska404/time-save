@@ -1,0 +1,118 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51BF79B276A4A4B6CFFA144B = {isa = PBXBuildFile; fileRef = 47402C1548883E46786C6556; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };};
+		AEDB015BBF592B55177435F9 = {isa = PBXBuildFile; fileRef = 820CA9D4356606AF3BEE8BE3; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };};
+		9A91E56EF3F86CC42DF858CA = {isa = PBXBuildFile; fileRef = 5CA91E8AD026D222D6C007DB; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };};
+		FEAE51A484DE34CFE047A9A6 = {isa = PBXBuildFile; fileRef = 343A3CDD36AFF6DDBD6EF753; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BCF2AB2369F3A99B7E5B8C81 = {isa = PBXContainerItemProxy; containerPortal = 44C29EDB103A2872F519AD0C; proxyType = 1; remoteGlobalIDString = 1C824F93CF578F29437F4836; remoteInfo = UsageReport;};
+		54AD3A729CEBA0972C6A022D = {isa = PBXContainerItemProxy; containerPortal = 44C29EDB103A2872F519AD0C; proxyType = 1; remoteGlobalIDString = 5BB719E7C850AFC42CE91C97; remoteInfo = LimitMonitor;};
+		64A8E48257347AADCB5C1365 = {isa = PBXContainerItemProxy; containerPortal = 44C29EDB103A2872F519AD0C; proxyType = 1; remoteGlobalIDString = 66B98664F0436F28FEE4CFB5; remoteInfo = BlockScreen;};
+		21CF5FB504D5C1B12F014471 = {isa = PBXContainerItemProxy; containerPortal = 44C29EDB103A2872F519AD0C; proxyType = 1; remoteGlobalIDString = 22D056BF0BA3695B816C3E40; remoteInfo = BlockActions;};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C44421B7DCE1913FB653F2FB = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = "$(EXTENSIONS_FOLDER_PATH)"; dstSubfolderSpec = 16; files = (51BF79B276A4A4B6CFFA144B); name = "Embed ExtensionKit Extensions"; runOnlyForDeploymentPostprocessing = 0;};
+		C7F3200D5FC2B66BA8F789A3 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (AEDB015BBF592B55177435F9, 9A91E56EF3F86CC42DF858CA, FEAE51A484DE34CFE047A9A6); name = "Embed Foundation Extensions"; runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		593616DE15330C0FB2D55E55 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Base.xcconfig; sourceTree = "<group>";};
+		D4FA51FB601B5634392269EC = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeSave.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		47402C1548883E46786C6556 = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = UsageReport.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+		820CA9D4356606AF3BEE8BE3 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LimitMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+		5CA91E8AD026D222D6C007DB = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BlockScreen.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+		343A3CDD36AFF6DDBD6EF753 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BlockActions.appex; sourceTree = BUILT_PRODUCTS_DIR;};
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		639B8772FBEDA291286F010B = {isa = PBXFileSystemSynchronizedRootGroup; path = TimeSave; sourceTree = "<group>";};
+		5A24E91A2D555BAAB65D3D72 = {isa = PBXFileSystemSynchronizedRootGroup; path = UsageReport; sourceTree = "<group>";};
+		776B5523F7063DC9F2FA4D4B = {isa = PBXFileSystemSynchronizedRootGroup; path = LimitMonitor; sourceTree = "<group>";};
+		ED88A808EF8E08441922601D = {isa = PBXFileSystemSynchronizedRootGroup; path = BlockScreen; sourceTree = "<group>";};
+		8A61F3A52AD9E6BF7B4E5D52 = {isa = PBXFileSystemSynchronizedRootGroup; path = BlockActions; sourceTree = "<group>";};
+		A01B5CB932856B6168E43F89 = {isa = PBXFileSystemSynchronizedRootGroup; path = Shared; sourceTree = "<group>";};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F3B54CAEDBD3D577D65F9A30 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		F2A8BE2F69B0E92FE2377638 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		538AC4FD99830DFDD2F4FD30 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		DED8C4BED55C2AD74813819F = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		DE2029BBBC63FED11AF096AA = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D6E4A9B6646C62FC48BAA6DD = {isa = PBXGroup; children = (D4FA51FB601B5634392269EC, 47402C1548883E46786C6556, 820CA9D4356606AF3BEE8BE3, 5CA91E8AD026D222D6C007DB, 343A3CDD36AFF6DDBD6EF753); name = Products; sourceTree = "<group>";};
+		FAD58DE7366495DB4650CFEF = {isa = PBXGroup; children = (639B8772FBEDA291286F010B, A01B5CB932856B6168E43F89, 5A24E91A2D555BAAB65D3D72, 776B5523F7063DC9F2FA4D4B, ED88A808EF8E08441922601D, 8A61F3A52AD9E6BF7B4E5D52, 593616DE15330C0FB2D55E55, D6E4A9B6646C62FC48BAA6DD); sourceTree = "<group>";};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		989C2576479D3F99AC1A0F17 = {isa = PBXNativeTarget; buildConfigurationList = A6D33F388A864112E258268B; buildPhases = (C19DAE661C85E2B1A43982E4, F3B54CAEDBD3D577D65F9A30, 69DA3330ACD2007CADFA28C2, C44421B7DCE1913FB653F2FB, C7F3200D5FC2B66BA8F789A3); buildRules = (); dependencies = (87EAB2101ABEE9E8DF63E83A,0E7A2E9FCA62E893944CA875,7A831EF42935DB57A9C3AF4E,FB3F7C97CB65AE02CC1A0F30); fileSystemSynchronizedGroups = (639B8772FBEDA291286F010B, A01B5CB932856B6168E43F89); name = TimeSave; productName = TimeSave; productReference = D4FA51FB601B5634392269EC; productType = "com.apple.product-type.application";};
+		1C824F93CF578F29437F4836 = {isa = PBXNativeTarget; buildConfigurationList = 216847091438E762C197AAD4; buildPhases = (F77CA91202A2A5153F09972D, F2A8BE2F69B0E92FE2377638, 39610E2921D2A974651CB162); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (5A24E91A2D555BAAB65D3D72, A01B5CB932856B6168E43F89); name = UsageReport; productName = UsageReport; productReference = 47402C1548883E46786C6556; productType = "com.apple.product-type.extensionkit-extension";};
+		5BB719E7C850AFC42CE91C97 = {isa = PBXNativeTarget; buildConfigurationList = 0027212ACFFE4660D7E9F8DA; buildPhases = (D76BF9A0047CF564C63B5721, 538AC4FD99830DFDD2F4FD30, 82A1B7448A64B2A6569709C9); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (776B5523F7063DC9F2FA4D4B, A01B5CB932856B6168E43F89); name = LimitMonitor; productName = LimitMonitor; productReference = 820CA9D4356606AF3BEE8BE3; productType = "com.apple.product-type.app-extension";};
+		66B98664F0436F28FEE4CFB5 = {isa = PBXNativeTarget; buildConfigurationList = D95375CBD74D84342FED8C7D; buildPhases = (6716E6102AE8654A2A446DA8, DED8C4BED55C2AD74813819F, AD81E337BA84F3527BE79891); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (ED88A808EF8E08441922601D, A01B5CB932856B6168E43F89); name = BlockScreen; productName = BlockScreen; productReference = 5CA91E8AD026D222D6C007DB; productType = "com.apple.product-type.app-extension";};
+		22D056BF0BA3695B816C3E40 = {isa = PBXNativeTarget; buildConfigurationList = A3D6303C148A44020BBADE07; buildPhases = (D51A7EE087909BCC35908DA1, DE2029BBBC63FED11AF096AA, ED0EA3453C8333CD615B2311); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (8A61F3A52AD9E6BF7B4E5D52, A01B5CB932856B6168E43F89); name = BlockActions; productName = BlockActions; productReference = 343A3CDD36AFF6DDBD6EF753; productType = "com.apple.product-type.app-extension";};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		44C29EDB103A2872F519AD0C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; }; buildConfigurationList = 9E69C5AB188AE8FE872E6BEB; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, es, Base); mainGroup = FAD58DE7366495DB4650CFEF; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = D6E4A9B6646C62FC48BAA6DD; projectDirPath = ""; projectRoot = ""; targets = (989C2576479D3F99AC1A0F17, 1C824F93CF578F29437F4836, 5BB719E7C850AFC42CE91C97, 66B98664F0436F28FEE4CFB5, 22D056BF0BA3695B816C3E40);};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69DA3330ACD2007CADFA28C2 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		39610E2921D2A974651CB162 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		82A1B7448A64B2A6569709C9 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		AD81E337BA84F3527BE79891 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		ED0EA3453C8333CD615B2311 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C19DAE661C85E2B1A43982E4 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		F77CA91202A2A5153F09972D = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		D76BF9A0047CF564C63B5721 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		6716E6102AE8654A2A446DA8 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		D51A7EE087909BCC35908DA1 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		87EAB2101ABEE9E8DF63E83A = {isa = PBXTargetDependency; target = 1C824F93CF578F29437F4836; targetProxy = BCF2AB2369F3A99B7E5B8C81;};
+		0E7A2E9FCA62E893944CA875 = {isa = PBXTargetDependency; target = 5BB719E7C850AFC42CE91C97; targetProxy = 54AD3A729CEBA0972C6A022D;};
+		7A831EF42935DB57A9C3AF4E = {isa = PBXTargetDependency; target = 66B98664F0436F28FEE4CFB5; targetProxy = 64A8E48257347AADCB5C1365;};
+		FB3F7C97CB65AE02CC1A0F30 = {isa = PBXTargetDependency; target = 22D056BF0BA3695B816C3E40; targetProxy = 21CF5FB504D5C1B12F014471;};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA9139DD8B03E3F922556BF8 = {isa = XCBuildConfiguration; baseConfigurationReference = 593616DE15330C0FB2D55E55; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; IPHONEOS_DEPLOYMENT_TARGET = 26.0; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Automatic; CODE_SIGN_ENTITLEMENTS = Config/TimeSave.entitlements; GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; SWIFT_EMIT_LOC_STRINGS = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; ENABLE_TESTABILITY = YES; DEBUG_INFORMATION_FORMAT = dwarf; GCC_OPTIMIZATION_LEVEL = 0;}; name = Debug;};
+		FFE2104CCFAB79205AC64460 = {isa = XCBuildConfiguration; baseConfigurationReference = 593616DE15330C0FB2D55E55; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 0.1.0; IPHONEOS_DEPLOYMENT_TARGET = 26.0; SDKROOT = iphoneos; SWIFT_VERSION = 6.0; TARGETED_DEVICE_FAMILY = 1; CODE_SIGN_STYLE = Automatic; CODE_SIGN_ENTITLEMENTS = Config/TimeSave.entitlements; GENERATE_INFOPLIST_FILE = YES; PRODUCT_NAME = "$(TARGET_NAME)"; LOCALIZATION_PREFERS_STRING_CATALOGS = YES; SWIFT_EMIT_LOC_STRINGS = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES;}; name = Release;};
+		F89E7A43936F4638078DD494 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; INFOPLIST_KEY_CFBundleDisplayName = TimeSave; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";}; name = Debug;};
+		1DF9CAF6D09FC622762E563C = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; INFOPLIST_KEY_CFBundleDisplayName = TimeSave; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";}; name = Release;};
+		4F57F94602F5150F0B4E4731 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.UsageReport; INFOPLIST_FILE = "Config/UsageReport-Info.plist"; SWIFT_VERSION = 5.0; INFOPLIST_KEY_CFBundleDisplayName = UsageReport; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Debug;};
+		24563945534F71B852459399 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.UsageReport; INFOPLIST_FILE = "Config/UsageReport-Info.plist"; SWIFT_VERSION = 5.0; INFOPLIST_KEY_CFBundleDisplayName = UsageReport; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Release;};
+		533D81E7E5FE9375E503F43A = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.LimitMonitor; INFOPLIST_FILE = "Config/LimitMonitor-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = LimitMonitor; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Debug;};
+		20E39D12E15C11632F375AF8 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.LimitMonitor; INFOPLIST_FILE = "Config/LimitMonitor-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = LimitMonitor; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Release;};
+		2A5D96534F6632B0E20C9333 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.BlockScreen; INFOPLIST_FILE = "Config/BlockScreen-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = BlockScreen; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Debug;};
+		C3548767FB5E5C658BD5E21D = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.BlockScreen; INFOPLIST_FILE = "Config/BlockScreen-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = BlockScreen; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Release;};
+		FAE3F8D4FEEFCEC90C0A79A0 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.BlockActions; INFOPLIST_FILE = "Config/BlockActions-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = BlockActions; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Debug;};
+		02BF0FC111C73C37E966C1FB = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.waleska404.timesave.BlockActions; INFOPLIST_FILE = "Config/BlockActions-Info.plist"; INFOPLIST_KEY_CFBundleDisplayName = BlockActions; SKIP_INSTALL = YES; APPLICATION_EXTENSION_API_ONLY = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";}; name = Release;};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9E69C5AB188AE8FE872E6BEB = {isa = XCConfigurationList; buildConfigurations = (FA9139DD8B03E3F922556BF8, FFE2104CCFAB79205AC64460); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A6D33F388A864112E258268B = {isa = XCConfigurationList; buildConfigurations = (F89E7A43936F4638078DD494, 1DF9CAF6D09FC622762E563C); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		216847091438E762C197AAD4 = {isa = XCConfigurationList; buildConfigurations = (4F57F94602F5150F0B4E4731, 24563945534F71B852459399); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		0027212ACFFE4660D7E9F8DA = {isa = XCConfigurationList; buildConfigurations = (533D81E7E5FE9375E503F43A, 20E39D12E15C11632F375AF8); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		D95375CBD74D84342FED8C7D = {isa = XCConfigurationList; buildConfigurations = (2A5D96534F6632B0E20C9333, C3548767FB5E5C658BD5E21D); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A3D6303C148A44020BBADE07 = {isa = XCConfigurationList; buildConfigurations = (FAE3F8D4FEEFCEC90C0A79A0, 02BF0FC111C73C37E966C1FB); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+/* End XCConfigurationList section */
+	};
+	rootObject = 44C29EDB103A2872F519AD0C;
+}
